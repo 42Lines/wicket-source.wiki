@@ -41,7 +41,7 @@ Usage, in the base **Page** class for the application:
 
 `}`
 
-
+Obviously, whatever debug check you do around each of those two parts, ensure that the matching debug flag is set to true in your dev environment or you won't see any useful output.  The process used to discover instantiation locations is a bit slow and should not be used in a production environment.
 
 
 ## Firebug Extension for Firefox
