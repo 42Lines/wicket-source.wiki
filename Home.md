@@ -10,36 +10,26 @@ There are three parts.
 
 ## Wicket Module wicket-source
 
-[wicketsource-1.0.jar](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.0-SNAPSHOT.jar) plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so: 
-
-`wicketsource="net.simsa.photo.web.MainMenuPanel:35" `
+[wicketsource-1.0.jar](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.0-SNAPSHOT.jar) plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.simsa.photo.web.MainMenuPanel:35" `
 
 Usage, in your **WicketApplication** class (choose any debug condition you wish, but the instantiation listener most closely matches the behavior specified here).
 
-`if (getDebugSettings().isLinePreciseReportingOnNewComponentEnabled()) {`
-
-`     addComponentInstantiationListener(new AttributeModifyingInstantiationListener());`
-
-`}`
+     if (getDebugSettings().isLinePreciseReportingOnNewComponentEnabled()) {
+          addComponentInstantiationListener(new AttributeModifyingInstantiationListener());
+     }
 
 Usage, in the base **Page** class for the application:
 
 
-`private AttributeModifyingComponentVisitor locationTagger = new AttributeModifyingComponentVisitor(); // member variable`
- 
-`@Override`
-
-`protected void onBeforeRender() {`
-
-`  super.onBeforeRender(); // goes first so repeating views/grids/datatables have rendered children.`
-
-`  if (getApplication().getDebugSettings().isOutputMarkupContainerClassName()) {`
-
-`	locationTagger.addClassNameVisitor(this);`
-
-`  }`
-
-`}`
+     private AttributeModifyingComponentVisitor locationTagger = 
+         new AttributeModifyingComponentVisitor(); // member variable
+     @Override
+     protected void onBeforeRender() {
+       super.onBeforeRender(); // goes first so repeating views/grids/datatables have rendered children.
+       if (getApplication().getDebugSettings().isOutputMarkupContainerClassName()) {
+     	locationTagger.addClassNameVisitor(this);
+       }
+     }
 
 Obviously, whatever debug check you do around each of those two parts, ensure that the matching debug flag is set to true in your dev environment or you won't see any useful output.  The process used to discover instantiation locations is a bit slow and should not be used in a production environment.
 
