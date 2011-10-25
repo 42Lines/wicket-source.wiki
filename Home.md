@@ -1,4 +1,4 @@
-# Wicket-Source and SourceOpener - v1.0
+# About Wicket-Source and SourceOpener - v1.0
 
 This set of tools provides full-circle visibility into the HTML and Java components used by a Wicket application, so you can jump directly to a component to make changes. It is meant primarily as a web developer tool.
 
