@@ -10,7 +10,8 @@ There are three parts.
 
 ## Wicket Module
 
-wicketsource-1.0.jar plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so: 
+[wicketsource-1.0.jar](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.0-SNAPSHOT.jar) plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so: 
+
 `wicketsource="net.simsa.photo.web.MainMenuPanel:35" `
 
 Usage, in your **WicketApplication** class (choose any debug condition you wish, but the instantiation listener most closely matches the behavior specified here).
@@ -45,15 +46,15 @@ Usage, in the base **Page** class for the application:
 
 ## Firebug Extension for Firefox
 
-This is a Firebug extension, so yes, you need Firebug as well.
+This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
 
-The WicketSource (click to install) firebug extension lets you inspect an element and request that the file be opened in Eclipse.
+The [WicketSource](https://github.com/downloads/42Lines/wicket-source/wicketsource@gmail.com.xpi) (click to install) firebug extension lets you inspect an element and request that the file be opened in Eclipse.
 
 Inspect an element with Firebug, and then flip over to the WicketSource tab to see where in the Java code its Wicket component was created. Click the hyperlink to send a request to Eclipse to open the file (you'll need the Eclipse plug-in below for that to work).
 
 ## Eclipse Plug-in
 
-The SourceOpener plugin for Eclipse is the final step. To install, copy the jar into your \eclipse\dropins folder and restart Eclipse. Then go to the menu "Window", "Show View", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
+The [SourceOpener](https://github.com/downloads/42Lines/wicket-source/net.simsa.sourceopener_1.0.jar) plugin for Eclipse is the final step. To install, copy the jar into your \eclipse\dropins folder and restart Eclipse. Then go to the menu "Window", "Show View", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
 
 The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be briefly slow while the search engine initializes; the rest should be quite fast.
 
