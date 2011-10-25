@@ -8,7 +8,7 @@ There are three parts.
 2. Firebug Extension "WicketSource" - displays html attribute and lets you click to open.
 3. Eclipse plugin "Source Opener" - listens for clicks from Firefox and opens the file to that line.
 
-## Wicket Module
+## Wicket Module wicket-source
 
 [wicketsource-1.0.jar](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.0-SNAPSHOT.jar) plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so: 
 
@@ -44,7 +44,7 @@ Usage, in the base **Page** class for the application:
 Obviously, whatever debug check you do around each of those two parts, ensure that the matching debug flag is set to true in your dev environment or you won't see any useful output.  The process used to discover instantiation locations is a bit slow and should not be used in a production environment.
 
 
-## Firebug Extension for Firefox
+## WicketSource Firebug Extension for Firefox
 
 This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
 
@@ -55,7 +55,7 @@ Inspect an element with Firebug, and then flip over to the WicketSource tab to s
 ![Firebug Extension Screenshot, v1.0](https://github.com/42Lines/wicket-source/raw/master/releases/v1.0/firebug_extension_screenshot.png)
 
 
-## Eclipse Plug-in
+## SourceOpener Eclipse Plug-in
 
 The [SourceOpener](https://github.com/downloads/42Lines/wicket-source/net.simsa.sourceopener_1.0.jar) plugin for Eclipse is the final step. To install, copy the jar into your \eclipse\dropins folder and restart Eclipse. Then go to the menu "Window", "Show View", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
 
