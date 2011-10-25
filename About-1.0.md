@@ -52,6 +52,9 @@ The [WicketSource](https://github.com/downloads/42Lines/wicket-source/wicketsour
 
 Inspect an element with Firebug, and then flip over to the WicketSource tab to see where in the Java code its Wicket component was created. Click the hyperlink to send a request to Eclipse to open the file (you'll need the Eclipse plug-in below for that to work).
 
+![Firebug Extension Screenshot, v1.0](https://github.com/42Lines/wicket-source/raw/master/releases/v1.0/firebug_extension_screenshot.png)
+
+
 ## Eclipse Plug-in
 
 The [SourceOpener](https://github.com/downloads/42Lines/wicket-source/net.simsa.sourceopener_1.0.jar) plugin for Eclipse is the final step. To install, copy the jar into your \eclipse\dropins folder and restart Eclipse. Then go to the menu "Window", "Show View", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
@@ -59,6 +62,8 @@ The [SourceOpener](https://github.com/downloads/42Lines/wicket-source/net.simsa.
 The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be briefly slow while the search engine initializes; the rest should be quite fast.
 
 Double-click any item in the "Recent File Locations" tab, to reopen to that same line.
+
+![Eclipse Plug-in Screenshot, v1.0](https://github.com/42Lines/wicket-source/raw/master/releases/v1.0/eclipse_plugin_screenshot.png)
 
 WicketSource for Firebug and SourceOpener for Eclipse communicate across a port. You can set a different port through the preferences (make sure they both match!) and optionally require a password as well.
 
