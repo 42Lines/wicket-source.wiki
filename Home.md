@@ -10,7 +10,7 @@ There are three parts.
 
 ## Wicket Module wicket-source
 
-[wicketsource-1.0.jar](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.0-SNAPSHOT.jar) plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.simsa.photo.web.MainMenuPanel:35" `
+[wicketsource-1.5.1.01-SNAPSHOT.jar](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.5.1.01-SNAPSHOT.jar) plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.simsa.photo.web.MainMenuPanel:35" `
 
 Usage, in your **WicketApplication** class (choose any debug condition you wish, but the instantiation listener most closely matches the behavior specified here).
 
@@ -50,7 +50,7 @@ Inspect an element with Firebug, and then flip over to the WicketSource tab to s
 
 ## SourceOpener Eclipse Plug-in
 
-The [SourceOpener](https://github.com/downloads/42Lines/wicket-source/net.simsa.sourceopener_1.0.jar) plugin for Eclipse is the final step. To install, copy the jar into your \eclipse\dropins folder and restart Eclipse. Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
+The [SourceOpener](https://github.com/downloads/42Lines/wicket-source/net.simsa.sourceopener_1.5.1.01-SNAPSHOT.jar) plugin for Eclipse is the final step. To install, copy the jar into your \eclipse\dropins folder and restart Eclipse. Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
 
 The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be briefly slow while the search engine initializes; the rest should be quite fast.
 
