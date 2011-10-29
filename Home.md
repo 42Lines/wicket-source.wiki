@@ -1,4 +1,4 @@
-# About Wicket-Source and SourceOpener - v1.0
+# About Wicket-Source and SourceOpener
 
 This set of tools provides full-circle visibility into the HTML and Java components used by a Wicket application, so you can jump directly to a component to make changes. It is meant primarily as a web developer tool.
 
@@ -9,6 +9,8 @@ There are three parts.
 3. Eclipse plugin "Source Opener" - listens for clicks from Firefox and opens the file to that line.
 
 ## Wicket Module wicket-source
+
+Versioning of everything is based off of Wicket version ala wicketstuff's recommendations.  So, the following resources are matched to the 1.5.1 version of Wicket.
 
 [wicketsource-1.5.1.01-SNAPSHOT.jar](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.5.1.01-SNAPSHOT.jar) plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.simsa.photo.web.MainMenuPanel:35" `
 
