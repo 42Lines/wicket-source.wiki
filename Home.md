@@ -39,7 +39,7 @@ Usage, in the base **Page** class for the application:
 Obviously, whatever debug check you do around each of those two parts, ensure that the matching debug flag is set to true in your dev environment or you won't see any useful output.  The process used to discover instantiation locations is a bit slow and should not be used in a production environment.
 
 
-## WicketSource Firebug Extension for Firefox
+## WicketSource Firebug Extension for Firefox 7
 
 This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
 
@@ -50,7 +50,7 @@ Inspect an element with Firebug, and then flip over to the WicketSource tab to s
 ![Firebug Extension Screenshot, 2011-10-25](https://github.com/42Lines/wicket-source/raw/master/docs/firebug_extension_screenshot_20111025.png)
 
 
-## SourceOpener Eclipse Plug-in
+## SourceOpener Eclipse Plug-in for Eclipse Indigo
 
 The [SourceOpener](https://github.com/downloads/42Lines/wicket-source/net.simsa.sourceopener_1.5.1.01-SNAPSHOT.jar) plugin for Eclipse is the final step. To install, copy the jar into your \eclipse\dropins folder and restart Eclipse. Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
 
