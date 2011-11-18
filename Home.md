@@ -10,7 +10,7 @@ There are three parts.
 
 ## Wicket Module wicket-source
 
-Versioning of everything is based off of Wicket version ala wicketstuff's recommendations.  So, the following resources are matched to the 1.5.1 version of Wicket.  The downloads area contains [wicketsource-1.4.18](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.4.18.01.jar) if you need it; the other two parts are not dependent on wicket version and are inter-compatible.
+Versioning of everything is based off of Wicket version ala wicketstuff's recommendations.  So, the following resources are matched to the 1.5.1 version of Wicket.  The downloads area contains [wicketsource-1.4.18](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.4.18.02.jar) if you need it; the other two parts are not dependent on wicket version and are inter-compatible.
 
 [wicketsource-1.5.1.01-SNAPSHOT.jar](https://github.com/downloads/42Lines/wicket-source/wicketsource-1.5.1.01-SNAPSHOT.jar) plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.simsa.photo.web.MainMenuPanel:35" `
 
