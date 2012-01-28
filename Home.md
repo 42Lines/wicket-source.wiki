@@ -30,7 +30,7 @@ Usage, inside a debug flag check in your WicketApplication:
 
 Obviously, whatever debug check you do, ensure that the matching debug flag is set to true in your dev environment or you won't see any useful output.  The process used to discover instantiation locations is a bit slow and should not be used in a production environment.
 
-There is also a `wicket-source-demo` web application available via maven central.  It's a wicket quick start app modified to show what wicket-source can do.  It's a great way to test out your Firefox plugin and Eclipse drop-in plugin setups.
+There is also a `wicket-source-demo` web application available via maven central.  It's a wicket quick start app modified to show what wicket-source can do.  It's a great way to test out your Firefox plugin and Eclipse drop-in setups.
 
 ## WicketSource Firebug Extension for Firefox 7
 
