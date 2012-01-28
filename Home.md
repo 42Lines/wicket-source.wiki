@@ -21,7 +21,7 @@ Maven dependency:
      <dependency>
           <groupId>net.ftlines.wicket-source</groupId>
           <artifactId>wicket-source</artifactId>
-          <version>${project.version}</version>
+          <version>1.5.0_06</version>
      </dependency>
 
 Usage, inside a debug flag check in your WicketApplication:
