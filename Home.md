@@ -10,6 +10,8 @@ There are three parts.
 2. Firebug Extension "WicketSource" - displays html attribute and lets you click to open.
 3. Eclipse plugin "Source Opener" - listens for clicks from Firefox and opens the file to that line.
 
+A Chrome extension is "in the works" but it relies on experimental devtool extension APIs, so it will not be ready until Chrome makes those APIs standard instead of experimental.
+
 ## Wicket Module wicket-source
 
 Versioning of everything is based off of Wicket version ala wicketstuff's recommendations.  So, the following resources are matched to the 1.5.x version of Wicket.  
