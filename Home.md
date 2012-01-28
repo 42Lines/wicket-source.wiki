@@ -30,14 +30,13 @@ Usage, inside a debug flag check in your WicketApplication:
 
 Obviously, whatever debug check you do, ensure that the matching debug flag is set to true in your dev environment or you won't see any useful output.  The process used to discover instantiation locations is a bit slow and should not be used in a production environment.
 
+There is also a `wicket-source-demo` web application available via maven central.  It's a wicket quick start app modified to show what wicket-source can do.  It's a great way to test out your Firefox plugin and Eclipse drop-in plugin setups.
 
 ## WicketSource Firebug Extension for Firefox 7
 
 This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
 
 The [WicketSource](https://github.com/downloads/42Lines/wicket-source/wicketsource@gmail.com.xpi) (click to install) firebug extension lets you inspect an element and request that the file be opened in Eclipse.
-
-<input type="text" wicketsource="net.ftlines.Sample:35" disabled="disabled" value="Inspect Me!">
 
 Inspect an element with Firebug, and then flip over to the WicketSource tab to see where in the Java code its Wicket component was created. Click the hyperlink to send a request to Eclipse to open the file (you'll need the Eclipse plug-in below for that to work).
 
