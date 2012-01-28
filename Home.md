@@ -25,7 +25,8 @@ Maven dependency:
      </dependency>
 
 Usage, inside a debug flag check in your WicketApplication:
-`WicketSource.configure(this);`
+
+     WicketSource.configure(this);
 
 Obviously, whatever debug check you do, ensure that the matching debug flag is set to true in your dev environment or you won't see any useful output.  The process used to discover instantiation locations is a bit slow and should not be used in a production environment.
 
