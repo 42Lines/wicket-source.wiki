@@ -1,6 +1,6 @@
 # About Wicket-Source and SourceOpener
 
-This set of tools provides full-circle visibility into the HTML and Java components used by a Wicket application, so you can jump directly to a component to make changes. It is meant primarily as a web developer tool.
+Wicket-source displays component instantiation location in an html attribute, speeding the modification of existing wicket pages.  Inspect-Element from your web browser, click on a link, and Eclipse opens the Java source code to the location of that wicket component.  It is meant primarily as a wicket developer tool.
 
 There are three parts.
 
@@ -33,7 +33,11 @@ Inspect an element with Firebug, and then flip over to the WicketSource tab to s
 
 ## SourceOpener Eclipse Plug-in for Eclipse Indigo
 
-The SourceOpener plugin for Eclipse is the final step. To install, copy the jar into your \eclipse\dropins folder and restart Eclipse. Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
+The SourceOpener plugin for Eclipse is the final step. 
+
+To install, copy the jar from the Downloads area of this github project, into your \eclipse\dropins\ folder and restart Eclipse. 
+
+Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
 
 The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be briefly slow while the search engine initializes; the rest should be quite fast.
 
