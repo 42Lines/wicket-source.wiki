@@ -17,7 +17,8 @@ Versioning of everything is based off of Wicket version ala wicketstuff's recomm
 The module wicket-source plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.simsa.photo.web.MainMenuPanel:35" `
 
 Maven dependency:
-     &lt;dependency>
+
+     &lt;dependency&gt;
          &lt;groupId&gt;net.ftlines.wicket-source&lt;/groupId&gt;
          &lt;artifactId&gt;wicket-source&lt;/artifactId&gt;
          &lt;version&gt;1.5.0_06&lt;/version&gt;
