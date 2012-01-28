@@ -37,6 +37,8 @@ This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) 
 
 The [WicketSource](https://github.com/downloads/42Lines/wicket-source/wicketsource@gmail.com.xpi) (click to install) firebug extension lets you inspect an element and request that the file be opened in Eclipse.
 
+<input type="text" wicketsource="net.ftlines.Sample:35" disabled="disabled" value="Inspect Me!">
+
 Inspect an element with Firebug, and then flip over to the WicketSource tab to see where in the Java code its Wicket component was created. Click the hyperlink to send a request to Eclipse to open the file (you'll need the Eclipse plug-in below for that to work).
 
 ![Firebug Extension Screenshot, 2011-10-25](https://github.com/42Lines/wicket-source/raw/master/docs/firebug_extension_screenshot_20111025.png)
