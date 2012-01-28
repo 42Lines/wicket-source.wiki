@@ -18,11 +18,11 @@ The module wicket-source plugs in to your Wicket application to record the class
 
 Maven dependency:
 
-     &lt;dependency&gt;
-         &lt;groupId&gt;net.ftlines.wicket-source&lt;/groupId&gt;
-         &lt;artifactId&gt;wicket-source&lt;/artifactId&gt;
-         &lt;version&gt;1.5.0_06&lt;/version&gt;
-     &lt;/dependency&gt;
+     <dependency>
+          <groupId>net.ftlines.wicket-source</groupId>
+          <artifactId>wicket-source</artifactId>
+          <version>${project.version}</version>
+     </dependency>
 
 Usage, inside a debug flag check in your WicketApplication:
 `WicketSource.configure(this);`
