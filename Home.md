@@ -42,7 +42,7 @@ The [WicketSource](https://github.com/downloads/42Lines/wicket-source/wicketsour
 
 Inspect an element with Firebug, and then flip over to the WicketSource tab to see where in the Java code its Wicket component was created. Click the hyperlink to send a request to Eclipse to open the file (you'll need the Eclipse plug-in below for that to work).
 
-![Firebug Extension Screenshot, 2011-10-25](https://github.com/42Lines/wicket-source/raw/master/docs/firebug_extension_screenshot_20111025.png)
+![Firefox with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/firefox_screenshot.png)
 
 
 ## SourceOpener Eclipse Plug-in for Eclipse Indigo
@@ -57,7 +57,7 @@ The listener starts up by default, so it should be usable immediately. The first
 
 Double-click any item in the "Recent File Locations" tab, to reopen to that same line.
 
-![Eclipse Plug-in Screenshot 2011-10-25](https://github.com/42Lines/wicket-source/raw/master/docs/eclipse_plugin_screenshot_20111025.png)
+![Eclipse Screenshot with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/eclipse_screenshot.png)
 
 WicketSource for Firebug and SourceOpener for Eclipse communicate across a port. You can set a different port through the preferences (make sure they both match!) and optionally require a password as well.
 
