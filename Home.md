@@ -34,6 +34,10 @@ Obviously, whatever debug check you do, ensure that the matching debug flag is s
 
 There is also a `wicket-source-demo` web application available via maven central.  It's a wicket quick start app modified to show what wicket-source can do.  It's a great way to test out your Firefox plugin and Eclipse drop-in setups.
 
+## WicketSource Chrome Extension
+
+A Chrome extension is "in the works" but it relies on experimental devtool extension APIs, so it will not be ready until Chrome makes those APIs standard instead of experimental.  Stay tuned.
+
 ## WicketSource Firebug Extension for Firefox 7
 
 This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
