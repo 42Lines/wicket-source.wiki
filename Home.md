@@ -53,13 +53,11 @@ Inspect an element with Firebug, and then flip over to the WicketSource tab to s
 
 The SourceOpener plugin for Eclipse is the final step. 
 
-To install, copy the jar from the Downloads area of this github project, into your \eclipse\dropins\ folder and restart Eclipse. 
+**To install**, copy the jar from the Downloads area of this github project, into your \eclipse\dropins\ folder and restart Eclipse.  Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
 
-Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
+The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be slow to open the java file, while the search engine initializes; the rest should be quite fast.
 
-The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be briefly slow while the search engine initializes; the rest should be quite fast.
-
-Double-click any item in the "Recent File Locations" tab, to reopen to that same line.
+Eclipse will open directly to the line in the Java file when it receives the click from Firefox.  To reopen a line, double-click any item in the "Recent File Locations" tab.
 
 ![Eclipse Screenshot with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/eclipse_screenshot.png)
 
