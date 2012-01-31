@@ -39,7 +39,7 @@ There is also a `wicket-source-demo` web application available via maven central
 
 A Chrome extension is "in the works" but it relies on experimental devtool extension APIs, so it will not be ready until Chrome makes those APIs standard instead of experimental.  Stay tuned.
 
-## WicketSource Firebug Extension for Firefox 7
+## WicketSource Firebug Extension for Firefox 7,8,9
 
 This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
 
