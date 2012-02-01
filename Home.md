@@ -36,7 +36,9 @@ Obviously, whatever debug check you do, ensure that the matching debug flag is s
 There is also a `wicket-source-demo` web application available via maven central.  It's a wicket quick start app modified to show what wicket-source can do.  It's a great way to test out your Firefox plugin and Eclipse drop-in setups.
 
 If you need to track a snapshot release for bug fixes, the snapshot repo is:
+
      https://oss.sonatype.org/content/repositories/snapshots/
+
 and the current snapshot version as of Feb 2012 is `1.5.0.7-SNAPSHOT`
 
 ## WicketSource Chrome Extension
