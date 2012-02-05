@@ -24,7 +24,7 @@ Maven dependency:
      <dependency>
           <groupId>net.ftlines.wicket-source</groupId>
           <artifactId>wicket-source</artifactId>
-          <version>1.5.0_06</version>
+          <version>1.5.0.7</version>
      </dependency>
 
 Usage, inside a debug flag check in your WicketApplication:
@@ -39,7 +39,7 @@ If you need to track a snapshot release for bug fixes, the snapshot repo is:
 
      https://oss.sonatype.org/content/repositories/snapshots/
 
-and the current snapshot version as of Feb 2012 is `1.5.0.7-SNAPSHOT`
+and the current snapshot version as of Feb 2012 is `1.5.0.8-SNAPSHOT`
 
 ## WicketSource Chrome Extension
 
@@ -73,3 +73,13 @@ WicketSource for Firebug and SourceOpener for Eclipse communicate across a port.
 You can also stop and start the listener in Eclipse (red square to stop, green play button to start). It will pick up preference changes automatically, so you may never need to manually stop or start it.
 
 Enjoy!
+
+## IDE port for Intellij
+George Armhold ported the IDE plugin.  Thanks!!  He says:
+
+I just whipped up a plugin for Intellij.  It might not be publicly available until they have a chance to review it, but here's the link: http://plugins.intellij.net/plugin/?idea&id=6846
+
+You can https://github.com/armhold/wicket-source-intellij/tree/master/artifacts install the jar  manually if you don't feel like waiting for it to show up in the public repo.
+
+In the mean time source is on github:
+https://github.com/armhold/wicket-source-intellij.
