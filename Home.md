@@ -7,7 +7,7 @@ It lets you Inspect-Element from your web browser, click on a link in a Firebug 
 
 There are three parts.
 
-1. Wicket Module "wicket-source" - records where in the code each component is constructed. Adds an HTML attribute.
+1. Maven Module for wicket called "wicket-source" - records where in the code each component is constructed. Adds an HTML attribute.
 2. Browser Extension "WicketSource" - displays html attribute and lets you click to open. Available for Firefox+Firebug and for Chrome.
 3. Eclipse plugin "Source Opener" - listens for clicks from browser and opens the file to that line.
 
