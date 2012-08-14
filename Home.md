@@ -8,10 +8,9 @@ It lets you Inspect-Element from your web browser, click on a link in a Firebug 
 There are three parts.
 
 1. Wicket Module "wicket-source" - records where in the code each component is constructed. Adds an HTML attribute.
-2. Firebug Extension "WicketSource" - displays html attribute and lets you click to open.
-3. Eclipse plugin "Source Opener" - listens for clicks from Firefox and opens the file to that line.
+2. Browser Extension "WicketSource" - displays html attribute and lets you click to open. Available for Firefox+Firebug and for Chrome.
+3. Eclipse plugin "Source Opener" - listens for clicks from browser and opens the file to that line.
 
-A Chrome extension is "in the works" but it relies on experimental devtool extension APIs, so it will not be ready until Chrome makes those APIs standard instead of experimental.
 
 ## Wicket Module wicket-source
 
@@ -43,9 +42,10 @@ and the current snapshot version as of Feb 2012 is `1.5.0.8-SNAPSHOT`
 
 ## WicketSource Chrome Extension
 
-A Chrome extension is "in the works" but it relies on experimental devtool extension APIs, so it will not be ready until Chrome makes those APIs standard instead of experimental.  Stay tuned.
+Chrome extension is compatible with Chrome 18 and later.
 
-## WicketSource Firebug Extension for Firefox 7,8,9
+
+## WicketSource Firebug Extension for Firefox 7+
 
 This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
 
@@ -68,7 +68,7 @@ Eclipse will open directly to the line in the Java file when it receives the cli
 
 ![Eclipse Screenshot with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/eclipse_screenshot.png)
 
-WicketSource for Firebug and SourceOpener for Eclipse communicate across a port. You can set a different port through the preferences (make sure they both match!) and optionally require a password as well.
+WicketSource for browsers and SourceOpener for Eclipse communicate across a port. You can set a different port through the preferences (make sure they both match!) and optionally require a password as well.
 
 You can also stop and start the listener in Eclipse (red square to stop, green play button to start). It will pick up preference changes automatically, so you may never need to manually stop or start it.
 
