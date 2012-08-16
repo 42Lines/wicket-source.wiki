@@ -40,11 +40,6 @@ If you need to track a snapshot release for bug fixes, the snapshot repo is:
 
 and the current snapshot version as of Feb 2012 is `1.5.0.8-SNAPSHOT`
 
-## WicketSource Chrome Extension
-
-Chrome extension is compatible with Chrome 18 and later.
-
-
 ## WicketSource Firebug Extension for Firefox 7+
 
 This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
@@ -55,6 +50,11 @@ Inspect an element with Firebug, and then go to the WicketSource sidebar pane to
 
 ![Firefox with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/firefox_screenshot.png)
 
+## WicketSource Chrome Extension
+
+Chrome extension is compatible with Chrome 18 and later.  Just like the FireBug extension, the Chrome extension hangs off of "inspect element" and adds its own panel to the tool area.
+
+![Chrome with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/chrome_ws.png)
 
 ## SourceOpener Eclipse Plug-in for Eclipse Indigo
 
