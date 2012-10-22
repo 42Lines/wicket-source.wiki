@@ -26,6 +26,14 @@ Maven dependency:
           <version>1.5.0.7</version>
      </dependency>
 
+or, for Wicket 6 compatibility,
+
+     <dependency>
+          <groupId>net.ftlines.wicket-source</groupId>
+          <artifactId>wicket-source</artifactId>
+          <version>6.0.0.8</version>
+     </dependency>
+
 Usage, inside a debug flag check in your WicketApplication:
 
      WicketSource.configure(this);
@@ -38,7 +46,7 @@ If you need to track a snapshot release for bug fixes, the snapshot repo is:
 
      https://oss.sonatype.org/content/repositories/snapshots/
 
-and the current snapshot version as of Feb 2012 is `1.5.0.8-SNAPSHOT`
+and the current snapshot version as of Feb 2012 is `6.0.0.9-SNAPSHOT`
 
 ## WicketSource Firebug Extension for Firefox 7+
 
