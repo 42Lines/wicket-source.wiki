@@ -18,20 +18,20 @@ Versioning of everything is based off of Wicket version ala wicketstuff's recomm
 
 The module wicket-source plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.ftlines.wicketsource.demo:HomePage.java:59" `
 
-Maven dependency for Wicket 1.5:
-
-     <dependency>
-          <groupId>net.ftlines.wicket-source</groupId>
-          <artifactId>wicket-source</artifactId>
-          <version>1.5.0.7</version>
-     </dependency>
-
-or, for Wicket 6 compatibility,
+Maven dependency for Wicket 6:
 
      <dependency>
           <groupId>net.ftlines.wicket-source</groupId>
           <artifactId>wicket-source</artifactId>
           <version>6.0.0.8</version>
+     </dependency>
+
+or for Wicket 1.5:
+
+     <dependency>
+          <groupId>net.ftlines.wicket-source</groupId>
+          <artifactId>wicket-source</artifactId>
+          <version>1.5.0.7</version>
      </dependency>
 
 Usage, inside a debug flag check in your WicketApplication:
