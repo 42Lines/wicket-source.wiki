@@ -63,6 +63,7 @@ Inspect an element with Firebug, and then go to the WicketSource sidebar pane to
 Chrome extension is compatible with Chrome 18 and later.  Just like the FireBug extension, the Chrome extension hangs off of "inspect element" and adds its own panel to the tool area.
 
 The BEST way to install is through the Chrome Web Store, here:
+
 https://chrome.google.com/webstore/search/WicketSource
 
 Uninstall/delete your existing version of the plugin before installing from the web store.
