@@ -62,6 +62,15 @@ Inspect an element with Firebug, and then go to the WicketSource sidebar pane to
 
 Chrome extension is compatible with Chrome 18 and later.  Just like the FireBug extension, the Chrome extension hangs off of "inspect element" and adds its own panel to the tool area.
 
+Chrome has recently changed their extension installation options.  You can no longer install directly from github (or any third party website), for security reasons.  I will be working on getting this extension through Chrome Web Store approval, for proper installation and maintenance updates.  In the meantime, if you choose to use it, here's how.
+
+1. Download the crx file from my github Downloads area. Save it to your local computer as a file.
+2. In Chrome, open the Settings / Extensions page.
+3. Drag and drop the crx file onto the Extensions page.
+4. Grant it access to read your web sites, and then it will work.
+
+That last step is the security checker.  WicketSource plugin reads the web page to scan for wicketsource="*" in html tags.  Assuming you have the valid plugin from me, that's the only thing it actually uses. If you have doubts, you can unpack the extension and examine the javascript source.
+
 ![Chrome with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/chrome_ws.png)
 
 ## SourceOpener Eclipse Plug-in for Eclipse Indigo
