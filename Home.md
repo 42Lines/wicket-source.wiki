@@ -65,6 +65,9 @@ Chrome extension is compatible with Chrome 18 and later.  Just like the FireBug 
 The BEST way to install is through the Chrome Web Store, here:
 https://chrome.google.com/webstore/search/WicketSource
 
+Uninstall/delete your existing version of the plugin before installing from the web store.
+
+---
 If for some reason that is taken down, or you want the older version of the plugin, you can still install from the Downloads area.  But Chrome has recently changed their extension installation options.  You can no longer install directly from a web page on github (or any third party website), for security reasons. If you choose to use it, here's how.
 
 1. Download the crx file from my github Downloads area. Save it to your local computer as a file.
