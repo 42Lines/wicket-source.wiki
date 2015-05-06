@@ -34,6 +34,11 @@ or for Wicket 1.5:
           <version>1.5.0.7</version>
      </dependency>
 
+For Wicket 7 use 
+    
+    compile "net.ftlines.wicket-source:wicket-source:7.0.0"
+
+
 Usage, inside a debug flag check in your WicketApplication:
 
      WicketSource.configure(this);
